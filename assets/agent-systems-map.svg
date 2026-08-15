@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Building the reliability layer around coding agents</title>
+  <desc id="desc">CodeFacts and Pi in WSL feed a coding agent through verifiable facts and bounded runtime access. AgentSession makes the resulting work inspectable.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111f" />
+      <stop offset="0.55" stop-color="#10182b" />
+      <stop offset="1" stop-color="#15112a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fd1c5" />
+      <stop offset="0.48" stop-color="#7c8cff" />
+      <stop offset="1" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="agentFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#263252" />
+      <stop offset="1" stop-color="#211b43" />
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 9 4.5 L 0 9 z" fill="#7c8cff" />
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="418" rx="28" fill="url(#background)" stroke="#2a3554" stroke-width="2" />
+  <rect x="1" y="1" width="1198" height="418" rx="28" fill="url(#grid)" />
+  <circle cx="1050" cy="-35" r="235" fill="#7c3aed" opacity="0.08" />
+  <circle cx="105" cy="455" r="250" fill="#14b8a6" opacity="0.07" />
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <rect x="58" y="48" width="224" height="30" rx="15" fill="#17243a" stroke="#3a4b6d" />
+    <circle cx="77" cy="63" r="4" fill="#4fd1c5" filter="url(#glow)" />
+    <text x="91" y="68" fill="#a9b7d0" font-size="13" font-weight="650" letter-spacing="1.4">AGENT SYSTEMS · LOCAL-FIRST</text>
+
+    <text x="58" y="125" fill="#f3f6ff" font-size="39" font-weight="750" letter-spacing="-1.2">Making agent work</text>
+    <text x="58" y="171" fill="url(#accent)" font-size="39" font-weight="750" letter-spacing="-1.2">visible and verifiable.</text>
+    <text x="58" y="215" fill="#9ba9c3" font-size="17">
+      <tspan x="58" dy="0">Source-backed context. Bounded execution.</tspan>
+      <tspan x="58" dy="27">Inspectable sessions.</tspan>
+    </text>
+
+    <g transform="translate(58 294)">
+      <rect width="140" height="62" rx="14" fill="#102c32" stroke="#2f7f7c" />
+      <text x="18" y="25" fill="#7ce5db" font-size="11" font-weight="700" letter-spacing="1.5">CODEFACTS</text>
+      <text x="18" y="45" fill="#dce7f5" font-size="13">source proves</text>
+    </g>
+    <path d="M 207 325 C 240 325, 242 325, 271 325" fill="none" stroke="#4fd1c5" stroke-width="2" marker-end="url(#arrow)" />
+    <g transform="translate(282 294)">
+      <rect width="140" height="62" rx="14" fill="#1a2238" stroke="#52658d" />
+      <text x="18" y="25" fill="#9baeff" font-size="11" font-weight="700" letter-spacing="1.5">AGENT</text>
+      <text x="18" y="45" fill="#dce7f5" font-size="13">reasons + acts</text>
+    </g>
+    <path d="M 431 325 C 464 325, 466 325, 495 325" fill="none" stroke="#7c8cff" stroke-width="2" marker-end="url(#arrow)" />
+    <g transform="translate(506 294)">
+      <rect width="154" height="62" rx="14" fill="#211c38" stroke="#75549a" />
+      <text x="18" y="25" fill="#d4a7ff" font-size="11" font-weight="700" letter-spacing="1.5">AGENTSESSION</text>
+      <text x="18" y="45" fill="#dce7f5" font-size="13">people inspect</text>
+    </g>
+
+    <g transform="translate(590 52)">
+      <path d="M 126 95 C 171 95, 178 148, 224 148" fill="none" stroke="#4fd1c5" stroke-opacity="0.75" stroke-width="2" marker-end="url(#arrow)" />
+      <path d="M 126 205 C 171 205, 178 152, 224 152" fill="none" stroke="#c084fc" stroke-opacity="0.75" stroke-width="2" marker-end="url(#arrow)" />
+      <path d="M 384 150 L 436 150" fill="none" stroke="#7c8cff" stroke-width="2" marker-end="url(#arrow)" />
+
+      <g transform="translate(0 55)">
+        <rect width="126" height="80" rx="16" fill="#102c32" stroke="#2f7f7c" />
+        <text x="18" y="31" fill="#7ce5db" font-size="11" font-weight="700" letter-spacing="1.3">CODE</text>
+        <text x="18" y="55" fill="#eef4ff" font-size="15" font-weight="650">facts</text>
+      </g>
+      <g transform="translate(0 165)">
+        <rect width="126" height="80" rx="16" fill="#291b39" stroke="#765094" />
+        <text x="18" y="31" fill="#d4a7ff" font-size="11" font-weight="700" letter-spacing="1.3">PI · WSL</text>
+        <text x="18" y="55" fill="#eef4ff" font-size="15" font-weight="650">runtime</text>
+      </g>
+      <g transform="translate(234 107)">
+        <rect width="150" height="86" rx="20" fill="url(#agentFill)" stroke="#7286c4" stroke-width="1.5" />
+        <circle cx="28" cy="28" r="7" fill="#93a5ff" filter="url(#glow)" />
+        <text x="47" y="33" fill="#aebcff" font-size="11" font-weight="700" letter-spacing="1.4">AGENT</text>
+        <text x="22" y="63" fill="#f4f6ff" font-size="16" font-weight="650">reason + act</text>
+      </g>
+      <g transform="translate(446 107)">
+        <rect width="152" height="86" rx="20" fill="#172b2a" stroke="#427f72" />
+        <text x="20" y="32" fill="#79dbc0" font-size="11" font-weight="700" letter-spacing="1.3">SESSION</text>
+        <text x="20" y="57" fill="#f0f6ff" font-size="15" font-weight="650">trace + replay</text>
+      </g>
+
+      <rect x="186" y="271" width="258" height="34" rx="17" fill="#171f35" stroke="#39486d" />
+      <circle cx="206" cy="288" r="4" fill="#f6c177" />
+      <text x="219" y="293" fill="#aab7cf" font-size="12" font-weight="600" letter-spacing="0.6">GUARDRAILS · REVIEW · EVIDENCE</text>
+    </g>
+  </g>
+</svg>
