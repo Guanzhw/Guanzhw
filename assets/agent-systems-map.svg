@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Building the reliability layer around coding agents</title>
-  <desc id="desc">CodeFacts and Pi in WSL feed a coding agent through verifiable facts and bounded runtime access. AgentSession makes the resulting work inspectable.</desc>
+  <title id="title">From reliable agent systems to physical intelligence</title>
+  <desc id="desc">An animated system map. CodeFacts, coding agents, and AgentSession form a verifiable software foundation. A closed physical-intelligence loop connects perception, a world model, policy, action, and environmental feedback. Motion is disabled when reduced motion is preferred.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#09111f" />
@@ -29,23 +29,71 @@
     <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
       <path d="M 0 0 L 9 4.5 L 0 9 z" fill="#7c8cff" />
     </marker>
+    <marker id="loopArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 9 4.5 L 0 9 z" fill="#7de0d3" />
+    </marker>
+    <style>
+      .flow-line {
+        stroke-dasharray: 7 10;
+        animation: dash 7s linear infinite;
+      }
+      .loop-path {
+        fill: none;
+        stroke: #6077a9;
+        stroke-width: 2;
+        stroke-dasharray: 5 9;
+        marker-end: url(#loopArrow);
+        animation: dash 6s linear infinite;
+      }
+      .core-halo {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 2.8s ease-in-out infinite;
+      }
+      .signal-wave {
+        animation: blink 2.4s ease-in-out infinite;
+      }
+      .signal-wave.delay-1 { animation-delay: -0.8s; }
+      .signal-wave.delay-2 { animation-delay: -1.6s; }
+      .ambient-glow { animation: ambient 7s ease-in-out infinite alternate; }
+      .ambient-glow.slow { animation-duration: 10s; animation-delay: -3s; }
+      @keyframes dash { to { stroke-dashoffset: -68; } }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.24; transform: scale(0.9); }
+        50% { opacity: 0.7; transform: scale(1.15); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes ambient {
+        from { opacity: 0.045; }
+        to { opacity: 0.12; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-line, .loop-path, .core-halo, .signal-wave, .ambient-glow {
+          animation: none !important;
+        }
+        .motion-particle { display: none; }
+      }
+    </style>
   </defs>
 
   <rect x="1" y="1" width="1198" height="418" rx="28" fill="url(#background)" stroke="#2a3554" stroke-width="2" />
   <rect x="1" y="1" width="1198" height="418" rx="28" fill="url(#grid)" />
-  <circle cx="1050" cy="-35" r="235" fill="#7c3aed" opacity="0.08" />
-  <circle cx="105" cy="455" r="250" fill="#14b8a6" opacity="0.07" />
+  <circle class="ambient-glow slow" cx="1050" cy="-35" r="235" fill="#7c3aed" opacity="0.08" />
+  <circle class="ambient-glow" cx="105" cy="455" r="250" fill="#14b8a6" opacity="0.07" />
 
   <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-    <rect x="58" y="48" width="224" height="30" rx="15" fill="#17243a" stroke="#3a4b6d" />
+    <rect x="58" y="48" width="336" height="30" rx="15" fill="#17243a" stroke="#3a4b6d" />
     <circle cx="77" cy="63" r="4" fill="#4fd1c5" filter="url(#glow)" />
-    <text x="91" y="68" fill="#a9b7d0" font-size="13" font-weight="650" letter-spacing="1.4">AGENT SYSTEMS · LOCAL-FIRST</text>
+    <text x="91" y="68" fill="#a9b7d0" font-size="13" font-weight="650" letter-spacing="1.25">AGENT SYSTEMS → PHYSICAL INTELLIGENCE</text>
 
-    <text x="58" y="125" fill="#f3f6ff" font-size="39" font-weight="750" letter-spacing="-1.2">Making agent work</text>
-    <text x="58" y="171" fill="url(#accent)" font-size="39" font-weight="750" letter-spacing="-1.2">visible and verifiable.</text>
+    <text x="58" y="125" fill="#f3f6ff" font-size="39" font-weight="750" letter-spacing="-1.2">Building systems that</text>
+    <text x="58" y="171" fill="url(#accent)" font-size="39" font-weight="750" letter-spacing="-1.2">learn through action.</text>
     <text x="58" y="215" fill="#9ba9c3" font-size="17">
-      <tspan x="58" dy="0">Source-backed context. Bounded execution.</tspan>
-      <tspan x="58" dy="27">Inspectable sessions.</tspan>
+      <tspan x="58" dy="0">Grounded context. Bounded action.</tspan>
+      <tspan x="58" dy="27">Observable feedback.</tspan>
     </text>
 
     <g transform="translate(58 294)">
@@ -53,49 +101,89 @@
       <text x="18" y="25" fill="#7ce5db" font-size="11" font-weight="700" letter-spacing="1.5">CODEFACTS</text>
       <text x="18" y="45" fill="#dce7f5" font-size="13">source proves</text>
     </g>
-    <path d="M 207 325 C 240 325, 242 325, 271 325" fill="none" stroke="#4fd1c5" stroke-width="2" marker-end="url(#arrow)" />
+    <path class="flow-line" d="M 207 325 C 240 325, 242 325, 271 325" fill="none" stroke="#4fd1c5" stroke-width="2" marker-end="url(#arrow)" />
     <g transform="translate(282 294)">
       <rect width="140" height="62" rx="14" fill="#1a2238" stroke="#52658d" />
       <text x="18" y="25" fill="#9baeff" font-size="11" font-weight="700" letter-spacing="1.5">AGENT</text>
       <text x="18" y="45" fill="#dce7f5" font-size="13">reasons + acts</text>
     </g>
-    <path d="M 431 325 C 464 325, 466 325, 495 325" fill="none" stroke="#7c8cff" stroke-width="2" marker-end="url(#arrow)" />
+    <path class="flow-line" d="M 431 325 C 464 325, 466 325, 495 325" fill="none" stroke="#7c8cff" stroke-width="2" marker-end="url(#arrow)" />
     <g transform="translate(506 294)">
       <rect width="154" height="62" rx="14" fill="#211c38" stroke="#75549a" />
       <text x="18" y="25" fill="#d4a7ff" font-size="11" font-weight="700" letter-spacing="1.5">AGENTSESSION</text>
       <text x="18" y="45" fill="#dce7f5" font-size="13">people inspect</text>
     </g>
 
-    <g transform="translate(590 52)">
-      <path d="M 126 95 C 171 95, 178 148, 224 148" fill="none" stroke="#4fd1c5" stroke-opacity="0.75" stroke-width="2" marker-end="url(#arrow)" />
-      <path d="M 126 205 C 171 205, 178 152, 224 152" fill="none" stroke="#c084fc" stroke-opacity="0.75" stroke-width="2" marker-end="url(#arrow)" />
-      <path d="M 384 150 L 436 150" fill="none" stroke="#7c8cff" stroke-width="2" marker-end="url(#arrow)" />
+    <g transform="translate(598 38)">
+      <text x="0" y="21" fill="#8fa0bc" font-size="11" font-weight="700" letter-spacing="1.8">THE NEXT LOOP</text>
+      <text x="116" y="21" fill="#53627d" font-size="11" font-weight="600">sense → model → act → learn</text>
 
-      <g transform="translate(0 55)">
-        <rect width="126" height="80" rx="16" fill="#102c32" stroke="#2f7f7c" />
-        <text x="18" y="31" fill="#7ce5db" font-size="11" font-weight="700" letter-spacing="1.3">CODE</text>
-        <text x="18" y="55" fill="#eef4ff" font-size="15" font-weight="650">facts</text>
-      </g>
-      <g transform="translate(0 165)">
-        <rect width="126" height="80" rx="16" fill="#291b39" stroke="#765094" />
-        <text x="18" y="31" fill="#d4a7ff" font-size="11" font-weight="700" letter-spacing="1.3">PI · WSL</text>
-        <text x="18" y="55" fill="#eef4ff" font-size="15" font-weight="650">runtime</text>
-      </g>
-      <g transform="translate(234 107)">
-        <rect width="150" height="86" rx="20" fill="url(#agentFill)" stroke="#7286c4" stroke-width="1.5" />
-        <circle cx="28" cy="28" r="7" fill="#93a5ff" filter="url(#glow)" />
-        <text x="47" y="33" fill="#aebcff" font-size="11" font-weight="700" letter-spacing="1.4">AGENT</text>
-        <text x="22" y="63" fill="#f4f6ff" font-size="16" font-weight="650">reason + act</text>
-      </g>
-      <g transform="translate(446 107)">
-        <rect width="152" height="86" rx="20" fill="#172b2a" stroke="#427f72" />
-        <text x="20" y="32" fill="#79dbc0" font-size="11" font-weight="700" letter-spacing="1.3">SESSION</text>
-        <text x="20" y="57" fill="#f0f6ff" font-size="15" font-weight="650">trace + replay</text>
+      <path id="senseModel" class="loop-path" d="M 126 107 C 160 69, 196 62, 230 80" />
+      <path id="modelAct" class="loop-path" d="M 370 80 C 420 79, 455 105, 470 140" />
+      <path id="actWorld" class="loop-path" d="M 512 216 C 499 259, 438 294, 378 294" />
+      <path id="worldSense" class="loop-path" d="M 232 294 C 124 299, 40 238, 66 146" />
+
+      <path d="M 126 121 L 210 174" fill="none" stroke="#355b65" stroke-width="1.5" stroke-opacity="0.8" />
+      <path d="M 300 116 L 300 144" fill="none" stroke="#52658d" stroke-width="1.5" stroke-opacity="0.8" />
+      <path d="M 396 187 L 444 178" fill="none" stroke="#705290" stroke-width="1.5" stroke-opacity="0.8" />
+      <path d="M 300 230 L 300 258" fill="none" stroke="#48766d" stroke-width="1.5" stroke-opacity="0.8" />
+
+      <g transform="translate(0 68)">
+        <rect width="126" height="78" rx="17" fill="#102c32" stroke="#2f7f7c" />
+        <circle cx="25" cy="25" r="4" fill="#7ce5db" />
+        <path class="signal-wave" d="M 34 18 Q 44 25 34 32" fill="none" stroke="#7ce5db" stroke-width="1.8" stroke-linecap="round" />
+        <path class="signal-wave delay-1" d="M 39 13 Q 55 25 39 37" fill="none" stroke="#7ce5db" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" />
+        <text x="18" y="54" fill="#7ce5db" font-size="11" font-weight="700" letter-spacing="1.3">PERCEIVE</text>
       </g>
 
-      <rect x="186" y="271" width="258" height="34" rx="17" fill="#171f35" stroke="#39486d" />
-      <circle cx="206" cy="288" r="4" fill="#f6c177" />
-      <text x="219" y="293" fill="#aab7cf" font-size="12" font-weight="600" letter-spacing="0.6">GUARDRAILS · REVIEW · EVIDENCE</text>
+      <g transform="translate(230 40)">
+        <rect width="140" height="76" rx="17" fill="#19233b" stroke="#536994" />
+        <circle cx="24" cy="24" r="4" fill="#9baeff" />
+        <circle cx="39" cy="16" r="3" fill="#7186c4" />
+        <circle cx="42" cy="33" r="3" fill="#7186c4" />
+        <path d="M 27 22 L 36 17 M 27 26 L 39 32" stroke="#7186c4" stroke-width="1.4" />
+        <text x="18" y="55" fill="#aebcff" font-size="11" font-weight="700" letter-spacing="1.3">WORLD MODEL</text>
+      </g>
+
+      <g transform="translate(444 140)">
+        <rect width="136" height="76" rx="17" fill="#291b39" stroke="#765094" />
+        <path d="M 21 23 L 39 23 M 34 17 L 41 23 L 34 29" fill="none" stroke="#d4a7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="18" y="54" fill="#d4a7ff" font-size="11" font-weight="700" letter-spacing="1.3">ACT</text>
+      </g>
+
+      <g transform="translate(232 258)">
+        <rect width="146" height="74" rx="17" fill="#172b2a" stroke="#427f72" />
+        <path d="M 19 18 L 31 12 L 43 18 L 31 25 Z M 19 18 L 19 31 L 31 38 L 31 25 M 43 18 L 43 31 L 31 38" fill="none" stroke="#79dbc0" stroke-width="1.4" stroke-linejoin="round" />
+        <text x="55" y="29" fill="#79dbc0" font-size="11" font-weight="700" letter-spacing="1.3">WORLD</text>
+        <text x="55" y="48" fill="#a9c9c0" font-size="12">consequences</text>
+      </g>
+
+      <g transform="translate(210 144)">
+        <rect width="186" height="86" rx="22" fill="url(#agentFill)" stroke="#7286c4" stroke-width="1.5" />
+        <circle class="core-halo" cx="31" cy="29" r="13" fill="#8fa2ff" opacity="0.35" />
+        <circle cx="31" cy="29" r="6" fill="#b6c1ff" filter="url(#glow)" />
+        <text x="53" y="33" fill="#b5c2ff" font-size="11" font-weight="700" letter-spacing="1.5">POLICY</text>
+        <text x="22" y="64" fill="#f4f6ff" font-size="15" font-weight="650">learn from feedback</text>
+      </g>
+
+      <g class="motion-particle">
+        <circle r="4.5" fill="#7ce5db" filter="url(#glow)">
+          <animateMotion dur="3s" repeatCount="indefinite" path="M 126 107 C 160 69, 196 62, 230 80" />
+        </circle>
+        <circle r="4.5" fill="#9baeff" filter="url(#glow)">
+          <animateMotion dur="3.4s" begin="-1.1s" repeatCount="indefinite" path="M 370 80 C 420 79, 455 105, 470 140" />
+        </circle>
+        <circle r="4.5" fill="#d4a7ff" filter="url(#glow)">
+          <animateMotion dur="3.8s" begin="-2.2s" repeatCount="indefinite" path="M 512 216 C 499 259, 438 294, 378 294" />
+        </circle>
+        <circle r="4.5" fill="#79dbc0" filter="url(#glow)">
+          <animateMotion dur="4.2s" begin="-3.1s" repeatCount="indefinite" path="M 232 294 C 124 299, 40 238, 66 146" />
+        </circle>
+      </g>
+
+      <rect x="34" y="342" width="512" height="32" rx="16" fill="#141d31" stroke="#344360" />
+      <circle cx="54" cy="358" r="4" fill="#f6c177" />
+      <text x="67" y="363" fill="#aab7cf" font-size="11" font-weight="600" letter-spacing="0.75">GROUNDED STATE · BOUNDED ACTION · OBSERVABLE TRAJECTORY</text>
     </g>
   </g>
 </svg>

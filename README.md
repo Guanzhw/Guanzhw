@@ -1,16 +1,22 @@
 <p align="center">
-  <img src="./assets/agent-systems-map.svg" alt="A system map connecting source-backed code facts and Pi in WSL to coding agents and inspectable sessions" width="100%" />
+  <img src="./assets/agent-systems-map.svg" alt="An animated system map connecting verifiable agent infrastructure to a physical-intelligence loop of perception, modeling, policy, action, and feedback" width="100%" />
 </p>
 
 # Hi, I'm Guanzhw.
 
-I build the **reliability layer around coding agents**: tools that help them understand code, cross runtime boundaries, act with guardrails, and leave behind work that people can inspect.
+I build the **reliability layer around coding agents**: tools that help them understand code, cross runtime boundaries, act with guardrails, and leave behind work that people can inspect. I'm now turning that systems mindset toward **physical intelligence**—systems that perceive, form models, take action, and learn from consequences in the world.
 
 My current work follows one continuous path:
 
-> **source-backed context → bounded tools → safe execution → inspectable sessions**
+> **source-backed context → bounded action → observable feedback → grounded learning**
 
 I'm less interested in making an agent *sound* capable than in making its claims and actions easy to verify.
+
+## Where I'm heading
+
+Physical intelligence is the next loop I want to close: **perception → world model → policy → action → feedback**.
+
+Recent curriculum work has taken me through GridWorld, GAE/PPO, continuous-control mechanisms such as DDPG, TD3, and SAC, and model-based ideas including World Models and MuZero. The unfinished parts are exactly what pull me forward: moving from diagrams and simulated loops toward systems that can sense and act in the physical world—without giving up observability, safety boundaries, or evidence.
 
 ## What I'm building
 
@@ -29,8 +35,4 @@ I'm less interested in making an agent *sound* capable than in making its claims
 - **Small surfaces, sharp boundaries.** Fewer tools with explicit read-only and writable paths are easier for both people and agents to understand.
 - **Build from friction.** When a workflow problem repeats, I turn it into a bridge, inspector, or guardrail that can be tested and reused.
 
-## Current thread
-
-I'm exploring agent work as a system rather than a single chat: **codebase knowledge + delegation + runtime control + session provenance**.
-
-<sub>Mostly building with TypeScript, Node.js, MCP, SQLite, Windows, and WSL.</sub>
+<sub>Working across TypeScript, Node.js, MCP, SQLite, Python/PyTorch, Windows, and WSL.</sub>
